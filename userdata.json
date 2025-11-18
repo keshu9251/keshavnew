@@ -1,0 +1,28 @@
+{
+    "101": {
+      "username": "keshav",
+      "device_id": "ABC123XYZ",
+      "country_code": "IN",
+      "user_details": {
+        "age": 22,
+        "name": "Keshav Agarwal",
+        "photo": "local/photos/keshav.jpg",
+        "phone": "9876543210",
+        "address": "Jaipur, Rajasthan"
+      }
+    },
+  
+    "102": {
+      "username": "rahul",
+      "device_id": "XYZ987QWE",
+      "country_code": "IN",
+      "user_details": {
+        "age": 24,
+        "name": "Rahul Sharma",
+        "photo": "local/photos/rahul.jpg",
+        "phone": "9870001234",
+        "address": "Delhi"
+      }
+    }
+  }
+  
